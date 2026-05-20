@@ -21,11 +21,18 @@ pytest --cov=src --cov-report=xml
 
 ## Evidências de cobertura
 
-### Exercício 1
-- (placeholder) Evidência de cobertura aqui.
+Saída do pytest-cov:
+```text
+======================================================================= tests coverage =======================================================================
+______________________________________________________ coverage: platform win32, python 3.14.3-final-0 _______________________________________________________
 
-### Exercício 2
-- (placeholder) Evidência de cobertura aqui.
-
-### Exercício 3
-- (placeholder) Evidência de cobertura aqui.
+Name              Stmts   Miss  Cover   Missing
+-----------------------------------------------
+src\__init__.py       0      0   100%
+src\employee.py      21      0   100%
+src\person.py        34      0   100%
+src\triangle.py      12      0   100%
+-----------------------------------------------
+TOTAL                67      0   100%
+===================================================================== 38 passed in 0.34s =====================================================================
+```
